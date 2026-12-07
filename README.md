@@ -12,7 +12,7 @@ A demo website for a **community association**: three languages (English default
 ### Try-it-live steps
 1. Click **हिन्दी** / **한국어** in the top bar to switch language.
 2. **Membership** → choose Regular or Life member → fill in the form → *Test payment (demo)* → Register.
-3. Open **/wp-admin/** (you are already logged in as admin in your own sandbox) → **Paid Member Subscriptions → Payments**: the sign-up appears as *Pending* → **Complete payment**.
+3. Log out (My Account → Log out), then open **/wp-login.php** and log in with the sandbox admin **admin / password** (Playground's built-in account, only inside your own temporary copy) → **Paid Member Subscriptions → Payments**: the sign-up appears as *Pending* → **Complete payment**.
 4. **Events → Add New**: the *Languages* box on the right links the English, Hindi and Korean versions.
 
 Every visitor gets a private, temporary copy; nothing is saved on a server and closing the tab deletes it.
@@ -40,7 +40,7 @@ Hindi text is example copy and needs native review before real use.
 ### 직접 시험 순서
 1. 위 띠의 **हिन्दी** / **한국어** 를 눌러 언어를 바꿉니다.
 2. **회원가입** → 정회원·평생회원 선택 → 정보 입력 → *시험 결제(데모)* → 가입.
-3. 주소 끝에 **/wp-admin/** (내 브라우저 안 임시 사이트라 관리자로 이미 로그인됨) → **Paid Member Subscriptions → Payments** 에서 가입 건이 *대기* → **Complete payment**.
+3. 로그아웃(내 계정 → 로그아웃) 뒤 주소 끝에 **/wp-login.php** → 시험용 관리자 **admin / password** (Playground 기본 계정, 내 브라우저 안 임시 사이트에만 있음) → **Paid Member Subscriptions → Payments** 에서 가입 건이 *대기* → **Complete payment**.
 4. **Events → Add New**: 오른쪽 *언어* 상자에서 영어·힌디어·한국어 판을 연결합니다.
 
 방문자마다 따로 생기는 임시 사이트라 서버에 저장되지 않고, 탭을 닫으면 사라집니다. 힌디어 문구는 예시이며 실제 사용 전 원어민 검수가 필요합니다.

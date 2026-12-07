@@ -8,7 +8,7 @@
   "landingPage": "/",
   "preferredVersions": { "php": "8.3", "wp": "latest" },
   "features": { "networking": true },
-  "login": true,
+  "login": false,
   "steps": [
     { "step": "setSiteOptions", "options": { "permalink_structure": "/%postname%/", "blog_public": "0" } },
     { "step": "installTheme", "themeData": { "resource": "wordpress.org/themes", "slug": "astra" }, "options": { "activate": true } },
