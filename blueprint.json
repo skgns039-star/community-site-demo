@@ -6,17 +6,79 @@
     "author": "skgns039-star"
   },
   "landingPage": "/",
-  "preferredVersions": { "php": "8.3", "wp": "latest" },
-  "features": { "networking": true },
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
   "login": true,
   "steps": [
-    { "step": "setSiteOptions", "options": { "permalink_structure": "/%postname%/", "blog_public": "0" } },
-    { "step": "installTheme", "themeData": { "resource": "wordpress.org/themes", "slug": "astra" }, "options": { "activate": true } },
-    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "polylang" }, "options": { "activate": true } },
-    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "paid-member-subscriptions" }, "options": { "activate": true } },
-    { "step": "writeFile", "path": "/wordpress/wp-content/mu-plugins/demo159785-site.php", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/skgns039-star/community-site-demo/main/playground/demo159785-site.php" } },
-    { "step": "writeFile", "path": "/wordpress/setup_content.php", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/skgns039-star/community-site-demo/main/playground/setup_content.php" } },
-    { "step": "wp-cli", "command": "wp eval-file /wordpress/setup_content.php" },
-    { "step": "wp-cli", "command": "wp transient delete pms_run_setup_wizard" }
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "permalink_structure": "/%postname%/",
+        "blog_public": "0"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "astra"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "polylang"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "paid-member-subscriptions"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/mu-plugins/demo159785-site.php",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/skgns039-star/community-site-demo/main/playground/demo159785-site.php"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/setup_content.php",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/skgns039-star/community-site-demo/main/playground/setup_content.php"
+      }
+    },
+    {
+      "step": "wp-cli",
+      "command": "wp eval-file /wordpress/setup_content.php"
+    },
+    {
+      "step": "wp-cli",
+      "command": "wp transient delete pms_run_setup_wizard"
+    },
+    {
+      "step": "wp-cli",
+      "command": "wp option update cozmos_pms_plugin_optin no"
+    }
   ]
 }
